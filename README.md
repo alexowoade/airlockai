@@ -11,7 +11,7 @@ Two-Party Zero-Knowledge Deal Room & Hybrid AI Privacy Appliance (Web PWA, Chrom
 
 ### Option A: Live Web Demo (60 Seconds)
 1. Open https://airlockai-2026-alex.web.app (lands directly on the Zero-Knowledge Deal Room using synthetic corporate data by design: Elena Vance at Helios Robotics Corp verifying Apex Foundry LLC wire invoice against a 1.45M MSA).
-2. Click Run Shared-Vault Deal Room Airlock (0B Sent), copy the 64-char SHA-256 attestation, and click Run Zero-Knowledge Oracle Audit (Function Calling) to catch the 3-way wire fraud (+45% cap breach, +46 days past deadline, GB vs DE IBAN mismatch) with 0B raw PII sent.
+2. Click Run Shared-Vault Deal Room Airlock (0B Sent), copy the 64-char SHA-256 attestation, and click Run Zero-Knowledge Oracle Audit (Function Calling) to catch the 3-way wire fraud across 4 contradictions (+45% cap breach, +46 days past deadline, GB vs DE IBAN mismatch, unauthorized beneficiary) with 0B raw PII sent.
 3. Expand Zero-Knowledge Thinking Inspector to verify 0 Raw Secrets in Thoughts.
 4. Open Tab 2 to test stackable 3G + Low Battery Adaptive Routing (Score 0/100) and Run Full 7/7 Defense Gauntlet (4 client aborts + 3 live Firestore PERMISSION_DENIED rejections). Open Tab 3 to verify the SHA-256 Merkle Tree + non-extractable IndexedDB ECDSA P-256 proof offline.
 
